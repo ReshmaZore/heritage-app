@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Ajanta Caves",
+    "latitude": 20.5519,
+    "longitude": 75.7033,
+    "type": "Cultural Heritage",
+    "description": "Ancient Buddhist cave monuments dating back to the 2nd century BCE."
+  },
+  {
+    "name": "Ellora Caves",
+    "latitude": 20.0258,
+    "longitude": 75.1790,
+    "type": "Historical Monument",
+    "description": "Rock-cut caves featuring Hindu, Buddhist, and Jain monuments."
+  },
+  {
+    "name": "Raigad Fort",
+    "latitude": 18.2340,
+    "longitude": 73.4470,
+    "type": "Fort",
+    "description": "Capital of Chhatrapati Shivaji Maharaj’s kingdom."
+  },
+  {
+    "name": "Gateway of India",
+    "latitude": 18.9220,
+    "longitude": 72.8347,
+    "type": "Monument",
+    "description": "Iconic arch monument built during British rule."
+  }
+]

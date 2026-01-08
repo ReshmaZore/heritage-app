@@ -1,0 +1,20 @@
+/* html, body, [class*="css"] {
+    background-color: #0e1117;
+    color: #ffffff;
+}
+
+h1, h2, h3 {
+    color: #f5c518;
+}
+
+.card {
+    background-color: #161b22;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #30363d;
+    margin-top: 15px;
+}
+
+.card:hover {
+    border-color: #f5c518;
+} */
